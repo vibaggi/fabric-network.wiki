@@ -16,7 +16,7 @@ Tenha certeza que instalou todas as dependencias do Hyperledger Fabric:
 https://hyperledger-fabric.readthedocs.io/en/latest/install.html
 
 Execute o comando:
-`./start.sh chainv1` 
+`./start.sh` 
 
 ### Testar a rede
 
