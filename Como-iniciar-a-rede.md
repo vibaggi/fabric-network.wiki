@@ -20,23 +20,10 @@ Execute o comando:
 
 ### Testar a rede
 
-Se não houver problemas de instalação, podemos testar a rede com a pasta Application.
-vá até a paste e execute no shell: `npm install`
-Após a instalação já podemos executar os arquivos node.
+Se não houver problemas de instalação, podemos testar a rede com a pasta rest-api.
+vá até a pasta e execute no shell: `npm install`
+Em seguida iniciar o `npm start`.
 
-Primeiro é necessário criar um adm
-`node enrollAdm.js`
+Será iniciado um servidor no localhost:3000 por padrão. O rest-api foi projetado para o chaincode existente. Caso modifique o chaincode deverá criar/alterar a rest-api.
+Você pode usar o postman para fazer a chamada para o rest-api.
 
-Depois crie um usuário
-`node registerUser.js`
-
-Para inserir um asset:
-`node issue.js`
-
-Para fazer um trade de um asset:
-`node tradeLote.js`
-
-Para fazer uma consulta:
-`node query.js`
-
-Perceba que todos os arquivos são estáticos. Para alterar os dados de um asset que queira inserir, por exemplo, você deve inserir manualmente no código.
